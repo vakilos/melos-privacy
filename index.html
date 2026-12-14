@@ -17,7 +17,7 @@
 <main>
 <p><a href="index.html">&larr; Melos home</a></p>
 <h1>Melos – Privacy Policy</h1>
-<p class="muted">Last updated: 13 December 2026</p>
+<p class="muted">Last updated: 15 December 2026</p>
 
 <p>Melos is an Android app for managing song guides and setlists for live gigs and rehearsals, with a companion web app, <strong>Melos Companion</strong>, for preparing songs on a computer. This policy explains what happens to your data when you use them. The short version: your data stays on your devices, and nothing is sent to the developer.</p>
 
@@ -58,7 +58,9 @@
 
 <h2>MIDI devices and mixing desks (Melos Pro)</h2>
 <p>If you connect a MIDI foot controller such as a Morningstar MC8 Pro, or a Bluetooth MIDI adapter, Melos asks for the Nearby devices permission (on Android 11 and older, Bluetooth and location, because Android lets apps find Bluetooth devices only with it). Melos uses it only to find the controller when you tap "Find the controller", to connect to it, and to send it MIDI messages (bank, preset and scene changes, and the Live controller's knobs, faders and buttons). Melos does not use your location, and it keeps only the controller's name and Bluetooth address, on your device. Nothing about it leaves your device. You can withdraw the permission at any time in your phone's settings.</p>
-<p>Some mixing desks are reached over your local network instead (a Behringer X Air or Midas M Air over Wi-Fi, or an Allen &amp; Heath desk). For these, Melos connects only when you tap Connect, and only to the address you type in its MIDI settings, which it keeps on your device. It sends the desk scene changes and the Live controller's faders, mutes and sends, and, when you ask it to suggest controls, reads the desk's channel names to name them. This stays inside your local network: it does not go through the internet, and nothing is sent to the developer or anyone else.</p>
+<p>Some mixing desks are reached over your local network instead (a Behringer X Air or Midas M Air over Wi-Fi, or an Allen &amp; Heath desk). For these, Melos connects only to the address you type in its MIDI settings or to a desk it finds for you, and keeps that address on your device.</p>
+<p>Finding an X Air or M Air: when you open the MIDI settings with no address set, or tap "Find the desk", Melos sends a short "who is there?" message to the devices on the Wi-Fi network your phone is on (its local addresses only) and lists the desks that answer, with the name, model and firmware version each one gives. Other devices on the network receive that message but are not asked anything else, and nothing about them is kept. While a desk is connected, Melos uses that Wi-Fi network for it even when the network has no internet.</p>
+<p>Melos sends the desk scene and snapshot changes and the Live controller's faders, mutes and sends. From an X Air or M Air it also reads the names and colours you gave its channels, buses and effects, and where its faders, sends and mutes stand, so the controls show the desk's names, colours and levels. The names and colours are kept on your device (in the app's settings, not synced) until you clear the app's data; the levels are not kept. All of this stays inside your local network: it does not go through the internet, and nothing is sent to the developer or anyone else.</p>
 
 <h2>Recording audio</h2>
 <p>If you record audio for a song, Melos asks for the microphone permission the first time, after saying why. The microphone is used only while the recording window is open. The recording is kept with the song on your device, like an audio file you import, and travels with it into your own Google Drive copy if you use sync and into files you choose to share. Nothing is sent to the developer. You can withdraw the permission at any time in your phone's settings.</p>
